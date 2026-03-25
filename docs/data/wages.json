@@ -1,0 +1,220 @@
+{
+  "updatedOn": "2026-03-25",
+  "benefitProfiles": {
+    "trainee-rtp": {
+      "title": "RTP Benefits",
+      "subtitle": "RTP-specific trainee benefit schedule",
+      "items": [
+        "RTP EWTF: $3.82 (6/2/2025), $3.92 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "JATC: $0.72 (6/2/2025), $0.73 (6/1/2026)",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%"
+      ],
+      "note": "Based on Residential Agreement metropolitan sheet values."
+    },
+    "trainee-rt1-rt4": {
+      "title": "RT1-RT4 Benefits",
+      "subtitle": "Trainee benefits schedule for RT1 through RT4",
+      "items": [
+        "EWTF: $8.12 (6/2/2025), $8.22 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "JATC: $0.72 (6/2/2025), $0.73 (6/1/2026)",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%"
+      ],
+      "note": "Based on Residential Agreement metropolitan sheet values."
+    },
+    "trainee-rt5-rt8": {
+      "title": "RT5-RT8 Benefits",
+      "subtitle": "Trainee benefits schedule for RT5 through RT8",
+      "items": [
+        "EWTF: $8.12 (6/2/2025), $8.22 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $1.09 (6/2/2025), $1.34 (6/1/2026)",
+        "JATC: $0.72 (6/2/2025), $0.73 (6/1/2026)",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%"
+      ],
+      "note": "Based on Residential Agreement metropolitan sheet values."
+    },
+    "residential-electrician": {
+      "title": "Residential Electrician Benefits",
+      "subtitle": "Benefits at Residential Electrician classification",
+      "items": [
+        "EWTF: $8.12 (6/2/2025), $8.22 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $3.54 (6/2/2025), $3.79 (6/1/2026)",
+        "JATC: $0.72 (6/2/2025), $0.73 (6/1/2026)",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%"
+      ],
+      "note": "Based on Residential Agreement metropolitan sheet values."
+    },
+    "residential-wireman": {
+      "title": "Residential Wireman Benefits",
+      "subtitle": "Mechanic benefits schedule for RW1 through RW3",
+      "items": [
+        "EWTF: $8.12 (6/2/2025), $8.22 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $2.09 (6/2/2025), $2.34 (6/1/2026)",
+        "JATC: $0.72 (6/2/2025), $0.73 (6/1/2026)",
+        "Local 26 Pension: $2.57 (6/2/2025), $2.62 (6/1/2026)",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%"
+      ],
+      "note": "Based on Residential Agreement metropolitan sheet values."
+    }
+  },
+  "levels": [
+    {
+      "level": "Level 1",
+      "title": "Rates and Required Classes",
+      "classesRequired": [
+        "Basic First Aid",
+        "Basic Life Support",
+        "OSHA 10",
+        "CML Conduit Bending",
+        "CML Tech Math"
+      ],
+      "rows": [
+        {
+          "classification": "RTP",
+          "milestone": "First 12 months / 2000 hours",
+          "currentRate": 13.69,
+          "rate20260601": 14.30,
+          "benefitProfile": "trainee-rtp"
+        },
+        {
+          "classification": "RT1",
+          "milestone": "+6 months / 1000 hours",
+          "currentRate": 17.60,
+          "rate20260601": 18.39,
+          "benefitProfile": "trainee-rt1-rt4"
+        },
+        {
+          "classification": "RT2",
+          "milestone": "+6 months / 1000 hours",
+          "currentRate": 19.56,
+          "rate20260601": 20.43,
+          "benefitProfile": "trainee-rt1-rt4"
+        }
+      ]
+    },
+    {
+      "level": "Level 2",
+      "title": "Rates and Required Classes",
+      "classesRequired": [
+        "Residential Applications 2",
+        "CML Construction Drawings",
+        "CML Electrical Theory 1",
+        "CML Applied Codeology"
+      ],
+      "rows": [
+        {
+          "classification": "RT3",
+          "milestone": "+6 months / 1000 hours + first year school",
+          "currentRate": 21.51,
+          "rate20260601": 22.47,
+          "benefitProfile": "trainee-rt1-rt4"
+        },
+        {
+          "classification": "RT4",
+          "milestone": "+6 months / 1000 hours",
+          "currentRate": 23.47,
+          "rate20260601": 24.52,
+          "benefitProfile": "trainee-rt1-rt4"
+        },
+        {
+          "classification": "RT5",
+          "milestone": "+6 months / 1000 hours",
+          "currentRate": 25.42,
+          "rate20260601": 26.56,
+          "benefitProfile": "trainee-rt5-rt8"
+        },
+        {
+          "classification": "RT6",
+          "milestone": "+6 months / 1000 hours",
+          "currentRate": 27.38,
+          "rate20260601": 28.60,
+          "benefitProfile": "trainee-rt5-rt8"
+        }
+      ]
+    },
+    {
+      "level": "Level 3",
+      "title": "Rates",
+      "classesRequired": [
+        "No further classes required"
+      ],
+      "rows": [
+        {
+          "classification": "RT7",
+          "milestone": "+6 months / 1000 hours + second year school",
+          "currentRate": 29.33,
+          "rate20260601": 30.65,
+          "benefitProfile": "trainee-rt5-rt8"
+        },
+        {
+          "classification": "RT8",
+          "milestone": "+6 months / 1000 hours",
+          "currentRate": 31.29,
+          "rate20260601": 32.69,
+          "benefitProfile": "trainee-rt5-rt8"
+        }
+      ]
+    },
+    {
+      "level": "Level 4",
+      "title": "Training Program Completed",
+      "classesRequired": [],
+      "rows": [
+        {
+          "classification": "Residential Electrician",
+          "milestone": "Program completion",
+          "currentRate": 32.62,
+          "rate20260601": 34.08,
+          "benefitProfile": "residential-electrician"
+        }
+      ]
+    },
+    {
+      "level": "Level 5",
+      "title": "Obtain a Jurisdictional License (MD, VA, or DC)",
+      "classesRequired": [],
+      "rows": [
+        {
+          "classification": "Residential Wireman 1",
+          "milestone": "One license",
+          "currentRate": 39.11,
+          "rate20260601": 40.86,
+          "benefitProfile": "residential-wireman"
+        },
+        {
+          "classification": "Residential Wireman 2",
+          "milestone": "Two licenses",
+          "currentRate": 39.61,
+          "rate20260601": 41.36,
+          "benefitProfile": "residential-wireman"
+        },
+        {
+          "classification": "Residential Wireman 3",
+          "milestone": "Three licenses",
+          "currentRate": 40.11,
+          "rate20260601": 41.86,
+          "benefitProfile": "residential-wireman"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "updatedOn": "2026-03-25",
+  "sourceStatus": "Imported from 2024 - 2027 Local 26 Rates - ALL METRO.pdf (Inside Agreement, Metropolitan)",
+  "classifications": [
+    {
+      "id": "journeyman",
+      "name": "Journeyman",
+      "currentRate": 59.5,
+      "rate20260601": 62,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $4.87 (6/2/2025), $5.40 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $7.20 (6/2/2025), $7.45 (6/1/2026)",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "NEBF is calculated against gross earnings per sheet notes."
+    },
+    {
+      "id": "apprentice-1",
+      "name": "1st Period Apprentice (45%)",
+      "currentRate": 26.78,
+      "rate20260601": 27.9,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "1st and 2nd period apprentices share the same benefits schedule."
+    },
+    {
+      "id": "apprentice-2",
+      "name": "2nd Period Apprentice (47%)",
+      "currentRate": 27.97,
+      "rate20260601": 29.14,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "1st and 2nd period apprentices share the same benefits schedule."
+    },
+    {
+      "id": "apprentice-3",
+      "name": "3rd Period Apprentice (50%)",
+      "currentRate": 29.75,
+      "rate20260601": 31,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $1.81 (6/2/2025), $1.96 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $1.50",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "3rd through 6th period apprentices share this benefits schedule."
+    },
+    {
+      "id": "apprentice-4",
+      "name": "4th Period Apprentice (60%)",
+      "currentRate": 35.7,
+      "rate20260601": 37.2,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $1.81 (6/2/2025), $1.96 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $1.50",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "3rd through 6th period apprentices share this benefits schedule."
+    },
+    {
+      "id": "apprentice-5",
+      "name": "5th Period Apprentice (70%)",
+      "currentRate": 41.65,
+      "rate20260601": 43.4,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $1.81 (6/2/2025), $1.96 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $1.50",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "3rd through 6th period apprentices share this benefits schedule."
+    },
+    {
+      "id": "apprentice-6",
+      "name": "6th Period Apprentice (80%)",
+      "currentRate": 47.6,
+      "rate20260601": 49.6,
+      "benefits": [
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $1.81 (6/2/2025), $1.96 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $1.50",
+        "National LMCC: $0.01",
+        "Local LMCC: $0.15",
+        "Admin. Maintenance Fund: $0.14",
+        "NECA Service Charge: 0.75%",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "3rd through 6th period apprentices share this benefits schedule."
+    },
+    {
+      "id": "foreman-1",
+      "name": "Foreman I (3 to 5 employees, +3%)",
+      "currentRate": 61.29,
+      "rate20260601": 63.86,
+      "benefits": [
+        "Foreman premium is calculated over Journeyman scale: +3%",
+        "Journeyman benefits schedule applies",
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $4.87 (6/2/2025), $5.40 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $7.20 (6/2/2025), $7.45 (6/1/2026)",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "Derived from Journeyman scale using published supervisory premium percentages."
+    },
+    {
+      "id": "foreman-2",
+      "name": "Foreman II (6 to 12 employees, +8%)",
+      "currentRate": 64.26,
+      "rate20260601": 66.96,
+      "benefits": [
+        "Foreman premium is calculated over Journeyman scale: +8%",
+        "Journeyman benefits schedule applies",
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $4.87 (6/2/2025), $5.40 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $7.20 (6/2/2025), $7.45 (6/1/2026)",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "Derived from Journeyman scale using published supervisory premium percentages."
+    },
+    {
+      "id": "foreman-3",
+      "name": "Foreman III (13 to 20 employees, +10%)",
+      "currentRate": 65.45,
+      "rate20260601": 68.2,
+      "benefits": [
+        "Foreman premium is calculated over Journeyman scale: +10%",
+        "Journeyman benefits schedule applies",
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $4.87 (6/2/2025), $5.40 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $7.20 (6/2/2025), $7.45 (6/1/2026)",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "Derived from Journeyman scale using published supervisory premium percentages."
+    },
+    {
+      "id": "foreman-4",
+      "name": "Foreman IV (21 to 49 employees, +12%)",
+      "currentRate": 66.64,
+      "rate20260601": 69.44,
+      "benefits": [
+        "Foreman premium is calculated over Journeyman scale: +12%",
+        "Journeyman benefits schedule applies",
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $4.87 (6/2/2025), $5.40 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $7.20 (6/2/2025), $7.45 (6/1/2026)",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "Derived from Journeyman scale using published supervisory premium percentages."
+    },
+    {
+      "id": "foreman-5",
+      "name": "Foreman V (50+ employees, +20%)",
+      "currentRate": 71.4,
+      "rate20260601": 74.4,
+      "benefits": [
+        "Foreman premium is calculated over Journeyman scale: +20%",
+        "Journeyman benefits schedule applies",
+        "EWTF: $8.29 (6/2/2025), $8.34 (6/1/2026)",
+        "NEBF: 3% of gross earnings",
+        "IAP (Annuity): $4.87 (6/2/2025), $5.40 (6/1/2026)",
+        "JATC: $0.91 (6/2/2025), $0.92 (6/1/2026)",
+        "Local 26 Pension: $7.20 (6/2/2025), $7.45 (6/1/2026)",
+        "Paid Time Off accrual: 0.039 hr per hour worked"
+      ],
+      "benefitNotes": "Derived from Journeyman scale using published supervisory premium percentages."
+    }
+  ]
+}
